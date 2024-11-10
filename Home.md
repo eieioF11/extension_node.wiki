@@ -27,3 +27,22 @@ Add the following to package.xml
 ```c++
 #include "extension_node/extension_node.hpp"
 ```
+
+## Examples showing the use
+```c++
+#pragma once
+#include <iostream>
+#include "extension_node/extension_node.hpp"
+
+using namespace std::chrono_literals;
+class ExampleNode : public ext_rclcpp::ExtensionNode
+{
+public:
+	ExampleNode(const rclcpp::NodeOptions &options) : ExampleNode("", options) {}
+	ExampleNode(const std::string &name_space = "", const rclcpp::NodeOptions &options = rclcpp::NodeOptions()) : ext_rclcpp::ExtensionNode("example_node", name_space, options), tf_buffer_(this->get_clock()), listener_(tf_buffer_)
+	{
+	︙
+	}
+︙
+};
+```
