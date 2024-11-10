@@ -1,4 +1,6 @@
 # How to use extension_node
+## Dependence
+- [data_logger](https://github.com/eieioF11/data_logger)
 ## Install
 ### Installation with apt
 Go to the following site to add a repository \
@@ -8,11 +10,12 @@ https://eieiof11.github.io/ppa/
 
 Execute the following command to install
 ```bash
-sudo apt install ros-$ROS_DISTRO-extension-node
+sudo apt install ros-$ROS_DISTRO-data-logger ros-$ROS_DISTRO-extension-node
 ```
 ### Build Manually
 ```bash
 cd ros2_ws/src
+git clone https://github.com/eieioF11/data_logger.git
 git clone https://github.com/eieioF11/extension_node.git
 cd ../
 colcon build --symlink-install
