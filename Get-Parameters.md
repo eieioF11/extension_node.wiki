@@ -6,7 +6,7 @@ T val = param<T>("param name", default value);
 T variable;
 param<T>("param name",variable, default value);
 ```
-## Examples showing the use
+## Examples
 ```c++
 #pragma once
 #include <iostream>
