@@ -4,7 +4,7 @@
 ## Install
 ### Installation with apt
 Go to the following site to add a repository \
-※Installation by rosdep is also possible by adding a repository. \
+※Installation by rosdep is also possible by adding a repository. 
 
 https://eieiof11.github.io/ppa/
 
